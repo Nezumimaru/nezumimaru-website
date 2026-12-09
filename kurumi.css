@@ -52,13 +52,17 @@
 .kr-badges figure{margin:0;text-align:center}
 .kr-badges img,.kr-badge-ph{width:100%;aspect-ratio:1/1;border-radius:50%;background:#fff;box-shadow:0 4px 14px rgba(47,68,102,.15)}
 .kr-badge-ph{display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--kr-indigo-soft);border:2px dashed var(--kr-line);box-shadow:none}
-.kr-badges figcaption{margin-top:10px;font-size:14px;font-weight:700}
+.kr-badges figcaption{margin-top:10px;font-size:14px;font-weight:700;line-height:1.5}
+.kr-badges figcaption span{display:block;font-size:11px;color:var(--kr-red);letter-spacing:.08em}
+.kr-badges img{transition:transform .2s}.kr-badges figure:hover img{transform:rotate(-4deg) scale(1.03)}
 
 /* 販売 */
 .kr-price{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 20px}
 .kr-price div{background:#fff;border-radius:14px;padding:12px 18px;border:1px solid var(--kr-line)}
 .kr-price dt{font-size:12px;color:var(--kr-red);font-weight:700}
 .kr-price dd{margin:0;font-weight:700}
+.kr-price small{font-size:12px;font-weight:400}
+.kr-creator .kr-actions{margin-bottom:16px}
 .kr-table-wrap{overflow-x:auto}
 .kr-table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:14px}
 .kr-table th{background:var(--kr-indigo);color:#fff;text-align:left;padding:12px 16px}
