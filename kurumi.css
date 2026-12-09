@@ -1,0 +1,96 @@
+/* くるみ専用ページ：久留米絣の藍 × 帯の赤 × 生成り */
+.kurumi-page{--kr-indigo:#2f4466;--kr-indigo-soft:#5a6f8f;--kr-red:#c4493b;--kr-cream:#fbf6ec;--kr-tint:#edf1f6;--kr-line:#d7dde7;background:var(--kr-cream);color:#3b3330}
+.kurumi-page main{padding-bottom:90px}
+.kr-section{max-width:1040px;margin:0 auto;padding:72px 24px;scroll-margin-top:90px}
+.kr-tint{max-width:none;background:var(--kr-tint);padding-left:max(24px,calc((100% - 992px) / 2));padding-right:max(24px,calc((100% - 992px) / 2))}
+.kr-eyebrow{font-size:12px;font-weight:700;letter-spacing:.18em;color:var(--kr-red);margin:0 0 6px}
+.kr-section h2{font-size:clamp(24px,3.2vw,34px);line-height:1.45;margin:0 0 20px;color:var(--kr-indigo)}
+.kr-lead{font-size:15px;line-height:1.9;margin:0 0 28px}
+
+/* ヒーロー */
+.kr-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:40px;max-width:1100px;margin:0 auto;padding:56px 24px 40px}
+.kr-kicker{display:inline-block;background:var(--kr-indigo);color:#fff;font-size:12px;font-weight:700;padding:6px 14px;border-radius:20px;margin:0 0 20px;line-height:1.6}
+.kr-hero h1{font-size:clamp(44px,7vw,80px);line-height:1.05;margin:0 0 18px;color:var(--kr-indigo);letter-spacing:.02em}
+.kr-hero-sub{display:block;font-size:.32em;letter-spacing:.2em;color:var(--kr-red);margin-bottom:6px}
+.kr-hero h1 small{font-size:.32em;color:var(--kr-indigo-soft)}
+.kr-catch{font-size:clamp(17px,2vw,21px);font-weight:700;line-height:1.8;margin:0 0 22px}
+.kr-period{display:inline-block;background:#fff;border:2px solid var(--kr-red);border-radius:14px;padding:10px 18px;font-weight:700;margin:0 0 26px}
+.kr-period span{display:block;font-size:12px;color:var(--kr-red)}
+.kr-hero-art img{display:block;width:100%;max-width:440px;margin:0 auto;border-radius:24px;background:#fff}
+
+/* ボタン */
+.kr-actions{display:flex;flex-wrap:wrap;gap:12px}
+.kr-center{justify-content:center;margin-top:26px}
+.kr-btn{display:inline-block;padding:13px 26px;border-radius:30px;font-weight:700;font-size:15px;text-decoration:none;line-height:1.6}
+.kr-btn-main{background:var(--kr-red);color:#fff;box-shadow:0 4px 0 #9a3428}
+.kr-btn-main:hover{transform:translateY(2px);box-shadow:0 2px 0 #9a3428}
+.kr-btn-sub{background:#fff;color:var(--kr-indigo);border:2px solid var(--kr-indigo)}
+.kr-btn-sub:hover{background:var(--kr-tint)}
+
+/* くるみってどんな子 */
+.kr-about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px;align-items:center}
+.kr-about img{width:100%;border-radius:20px;background:#fff;border:1px solid var(--kr-line)}
+.kr-about p{font-size:15px;line-height:2;margin:0 0 14px}
+
+/* ぷちっぱ */
+.kr-facts{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.kr-facts li{background:#fff;border-radius:14px;padding:14px 18px;font-size:14px;line-height:1.8}
+.kr-facts strong{display:block;font-size:12px;color:var(--kr-red);letter-spacing:.06em}
+.kr-partner>p{font-size:15px;line-height:1.9;margin:0}
+
+/* STEP */
+.kr-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.kr-steps li{background:#fff;border:2px solid var(--kr-line);border-radius:18px;padding:20px}
+.kr-steps li.is-done{opacity:.75}
+.kr-steps li.is-now{border-color:var(--kr-red);background:#fff7f4}
+.kr-step-no{display:block;font-size:12px;font-weight:700;color:var(--kr-red);letter-spacing:.08em;margin-bottom:6px}
+.kr-steps strong{font-size:18px;color:var(--kr-indigo)}
+.kr-steps p{font-size:14px;line-height:1.8;margin:8px 0 0}
+
+/* 缶バッジ */
+.kr-badges{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.kr-badges figure{margin:0;text-align:center}
+.kr-badges img,.kr-badge-ph{width:100%;aspect-ratio:1/1;border-radius:50%;background:#fff;box-shadow:0 4px 14px rgba(47,68,102,.15)}
+.kr-badge-ph{display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--kr-indigo-soft);border:2px dashed var(--kr-line);box-shadow:none}
+.kr-badges figcaption{margin-top:10px;font-size:14px;font-weight:700}
+
+/* 販売 */
+.kr-price{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 20px}
+.kr-price div{background:#fff;border-radius:14px;padding:12px 18px;border:1px solid var(--kr-line)}
+.kr-price dt{font-size:12px;color:var(--kr-red);font-weight:700}
+.kr-price dd{margin:0;font-weight:700}
+.kr-table-wrap{overflow-x:auto}
+.kr-table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:14px}
+.kr-table th{background:var(--kr-indigo);color:#fff;text-align:left;padding:12px 16px}
+.kr-table td{padding:12px 16px;border-top:1px solid var(--kr-line);line-height:1.7}
+.kr-table td:first-child{font-weight:700;white-space:nowrap}
+.kr-note{font-size:13px;color:#6b605a;margin:12px 0 0}
+
+/* 漫画 */
+.kr-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.kr-gallery a{display:block;background:#fff;border-radius:16px;padding:12px;text-decoration:none;color:inherit;border:1px solid var(--kr-line)}
+.kr-gallery img{display:block;width:100%;aspect-ratio:3/4;object-fit:contain}
+.kr-gallery span{display:block;margin-top:8px;font-size:13px}
+
+/* 作者 */
+.kr-creator{text-align:center;max-width:720px}
+.kr-creator p{font-size:15px;line-height:1.9}
+.kr-tags{color:var(--kr-indigo-soft);font-weight:700}
+
+/* 追従ボタン */
+.kr-float{position:fixed;right:18px;bottom:18px;z-index:20;background:var(--kr-red);color:#fff;text-decoration:none;border-radius:18px;padding:10px 18px;box-shadow:0 6px 18px rgba(0,0,0,.18);line-height:1.5;text-align:center}
+.kr-float strong{display:block;font-size:15px}
+.kr-float span{font-size:12px}
+
+@media(max-width:760px){
+  .kr-hero{grid-template-columns:1fr;padding-top:32px;text-align:center}
+  .kr-hero-art{order:-1}
+  .kr-hero-art img{max-width:280px}
+  .kr-actions{justify-content:center}
+  .kr-section,.kr-tint{padding:52px 18px}
+  .kr-about,.kr-steps,.kr-facts{grid-template-columns:1fr}
+  .kr-badges{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .kr-gallery{grid-template-columns:1fr 1fr}
+  .kr-float{left:12px;right:12px;bottom:12px}
+}
+@media(prefers-reduced-motion:reduce){.kr-btn-main:hover{transform:none}}

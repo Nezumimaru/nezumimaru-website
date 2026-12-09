@@ -17,3 +17,11 @@
 @media(max-width:760px){.kurumi-vote{grid-template-columns:1fr;gap:22px;padding:22px 20px;border-radius:20px;scroll-margin-top:110px}.kurumi-vote-art{max-width:220px}.kurumi-vote-copy h2,.kurumi-vote-copy h3{font-size:23px}.kurumi-vote-copy p{font-size:13px}.kurumi-vote-copy .kurumi-vote-period{font-size:15px;padding:12px}.kurumi-vote-actions{align-items:stretch;flex-direction:column;gap:15px}.kurumi-vote-primary{text-align:center;padding:12px 15px}.kurumi-vote-social{text-align:center}.kurumi-vote-wrap{padding-top:0;padding-bottom:0}}
 
 .kurumi-vote.is-finalist .kurumi-vote-status{background:#93612c;color:#fff8e9}
+
+/* トップ：部門2くるみを大きく掲載（2026.12） */
+.kurumi-vote.kurumi-feature{grid-template-columns:minmax(240px,1fr) minmax(0,1.25fr);gap:44px;padding:40px;border:2px solid #b9c4d4}
+.kurumi-feature .kurumi-vote-art{max-width:400px}
+.kurumi-feature h3{font-size:clamp(26px,3vw,36px);line-height:1.45;margin:0 0 12px;color:#3d526f}
+@media(max-width:760px){.kurumi-vote.kurumi-feature{grid-template-columns:1fr;gap:22px;padding:24px 20px}.kurumi-feature .kurumi-vote-art{max-width:300px}}
+.chorori-thanks{max-width:760px;margin:26px auto;padding:16px 22px;border-radius:16px;background:#fff6ea;border:1px dashed #deaa85;font-size:14px;line-height:1.9;text-align:center}
+.chorori-thanks a{display:inline-block;margin:4px 8px 0;font-size:13px;color:#8e432b}
